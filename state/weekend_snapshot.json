@@ -1,1 +1,51 @@
-{}
+{
+  "created_at": "02.01.2027 02:04",
+  "df_en": [],
+  "df_vol_filtered": [
+    {
+      "Hisse": "AKBNK",
+      "Son Kapanış": 61.05,
+      "MTF Skor": 2,
+      "DN Mesafe %": 0.12,
+      "Buy_1H": "Hayır",
+      "Buy_4H": "Hayır",
+      "DN Yakınlık Gün": 2
+    },
+    {
+      "Hisse": "SOKM",
+      "Son Kapanış": 37.34,
+      "MTF Skor": 2,
+      "DN Mesafe %": 0.25,
+      "Buy_1H": "Hayır",
+      "Buy_4H": "Hayır",
+      "DN Yakınlık Gün": 2
+    },
+    {
+      "Hisse": "A1YEN",
+      "Son Kapanış": 1.28,
+      "MTF Skor": 2,
+      "DN Mesafe %": 0.29,
+      "Buy_1H": "Hayır",
+      "Buy_4H": "Hayır",
+      "DN Yakınlık Gün": 2
+    },
+    {
+      "Hisse": "YATAS",
+      "Son Kapanış": 18.98,
+      "MTF Skor": 2,
+      "DN Mesafe %": 0.39,
+      "Buy_1H": "Hayır",
+      "Buy_4H": "Hayır",
+      "DN Yakınlık Gün": 2
+    },
+    {
+      "Hisse": "ODAS",
+      "Son Kapanış": 3.6,
+      "MTF Skor": 2,
+      "DN Mesafe %": 1.13,
+      "Buy_1H": "Hayır",
+      "Buy_4H": "Hayır",
+      "DN Yakınlık Gün": 2
+    }
+  ]
+}
